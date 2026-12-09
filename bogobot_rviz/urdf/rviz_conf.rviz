@@ -143,6 +143,19 @@ Visualization Manager:
       Update Interval: 0
       Value: true
       Visual Enabled: true
+    - Class: rviz_default_plugins/Marker
+      Enabled: true
+      Name: FK mano izquierda
+      Namespaces:
+        fk_brazo: true
+      Topic:
+        Depth: 5
+        Durability Policy: Volatile
+        Filter size: 10
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /fk/marcador
+      Value: true
   Enabled: true
   Global Options:
     Background Color: 48; 48; 48

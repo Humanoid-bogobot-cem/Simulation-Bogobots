@@ -31,6 +31,8 @@ setup(
     entry_points={
         'console_scripts': [
             'joint_publisher = bogobot_rviz.joint_publisher:main',
+            'fk_brazo = bogobot_rviz.fk_brazo_node:main',
+            'balanceo_brazos = bogobot_rviz.balanceo_brazos:main',
         ],
     },
 )

@@ -31,6 +31,12 @@ def generate_launch_description():
             output='screen',
             parameters=[{'use_sim_time': use_sim_time}]),
         Node(
+            package='bogobot_rviz',
+            executable='fk_brazo',
+            name='fk_brazo',
+            output='screen',
+            parameters=[{'use_sim_time': use_sim_time}]),
+        Node(
             package='rviz2',
             executable='rviz2',
             name='rviz2',
